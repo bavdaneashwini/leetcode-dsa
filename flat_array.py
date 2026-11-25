@@ -12,3 +12,17 @@ def flat_array(input_array):
 
 res = flat_array(input)
 print(res)
+
+#Ruby function to flatten a nested array
+
+def flatten_array(input_array)
+  ans = []
+  input_array.each do |item|
+    if item.is_a?(Integer)
+      ans << item
+    else
+      ans.concat(flatten_array(item))
+    end
+  end
+  ans
+end
