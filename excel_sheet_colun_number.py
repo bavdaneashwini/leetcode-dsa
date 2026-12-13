@@ -22,4 +22,4 @@ def excel_sheet_colun_number(input)
         result = result * 26 + (char.ord - 'A'.ord + 1)
     end
 
-end
+endg

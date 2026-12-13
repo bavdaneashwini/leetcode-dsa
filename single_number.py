@@ -43,4 +43,4 @@ end
 
 nums = [3,4,5,5,4]
 ans = single_number(nums)
-puts ans
+puts ansg
